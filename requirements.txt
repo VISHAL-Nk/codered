@@ -1,0 +1,9 @@
+ai2thor
+stable-baselines3
+torch
+gymnasium
+opencv-python
+moviepy
+streamlit
+tensorboard
+pynput
