@@ -1,3 +1,6 @@
 Python-3.10.14/
 venv/
 Python-3.10.14.tgz
+logs/
+models/
+__pycache__/
